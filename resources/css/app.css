@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tulis kode custom css lainnya (font, dll) DI BAWAH SINI */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* Custom Styles */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navbar transparan berubah solid saat scroll */
+.nav-scrolled {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Hero section full height */
+.hero-fullscreen {
+    height: 100vh;
+    min-height: 600px;
+}
+
+/* Animasi fade in saat scroll */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Portfolio hover effect */
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+.portfolio-overlay {
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.nav-text-color {
+    color: white;
+}
+
+/* Warna teks navbar saat sudah di-scroll (Hitam) */
+.nav-scrolled .nav-text-color {
+    color: #1a1a1a; /* Ini adalah kode warna 'primary' Anda */
+}
